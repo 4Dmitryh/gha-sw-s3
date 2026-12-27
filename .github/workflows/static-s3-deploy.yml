@@ -15,5 +15,5 @@ jobs:
       - name: Code Static code to s3
         run: |
           aws s3 sync ./ s3://myghabucket0909/ \
-          --exlude "*" \
+          --exclude "*" \
           --include "index.html"
